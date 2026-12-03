@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blue - Consulta de Equipamentos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <img src="img/Blue_logo_azul_png.png" alt="Logo Blue" class="logo">
+            <h1>Consulta de Equipamentos</h1>
+            <p>Digite o código do produto para verificar os dispensers compatíveis.</p>
+        </header>
+
+        <main class="busca-box">
+            <input type="text" id="campoCodigo" placeholder="Ex: 89975 ou 85314" autocomplete="off">
+            <button onclick="buscarEquipamento()">Consultar</button>
+        </main>
+
+        <div class="atalhos">
+            <span>Exemplos:</span>
+            <button type="button" class="btn-tag" onclick="testarCodigo('89975')">89975</button>
+            <button type="button" class="btn-tag" onclick="testarCodigo('85314')">85314</button>
+        </div>
+
+        <div id="resultado" class="resultado-oculto"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
