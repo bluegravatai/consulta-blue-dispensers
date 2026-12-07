@@ -228,6 +228,19 @@ const catalogoProdutos = [
       { codigo: "86892", nome: "DISPENSER ROLAO BLACK - BLUE", imagem: "86892.png" },
       { codigo: "87116", nome: "DISPENSER ROLAO BLUE WHITE", imagem: "87116.png" }
     ]
+  },
+  {
+    codigo: "92768",
+    nome: "PAPEL TOALHA INTERFOLHADO  20X20 PCT  C/1000",
+    imagem: "92768.png",
+    dispensersCompativeis: [
+      { codigo: "86145", nome: "TOALHEIRO INTERFOLHADO BRANCO C/BRANCO", imagem: "86145.png" },
+      { codigo: "88800", nome: "TOALHEIRO INTERFOLHADO BRANCO/FUME", imagem: "88800.png" },
+      { codigo: "92707", nome: "TOALHEIRO INTERFOLHAS NOBRE SELECT PRETO FRENTE INOX ESCOVADO", imagem: "92707.png" },
+      { codigo: "88615", nome: "TOALHEIRO BLUE INTERFOLHAS MAX WHITE", imagem: "88615.png" },
+      { codigo: "90149", nome: "TOALHEIRO BLUE INTERFOLHAS MAX BLACK WHITE", imagem: "90149.png" },
+      { codigo: "92606", nome: "TOALHEIRO INTERFOLHAS 2 E 3 DOBRAS WHITE", imagem: "92606.png" }
+    ]
   }
 ];
 
