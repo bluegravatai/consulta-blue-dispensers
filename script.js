@@ -205,6 +205,16 @@ const catalogoProdutos = [
       { codigo: "86892", nome: "DISPENSER ROLAO BLACK - BLUE", imagem: "86892.png" },
       { codigo: "87116", nome: "DISPENSER ROLAO BLUE WHITE", imagem: "87116.png" }
     ]
+  },
+  {
+    codigo: "90152",
+    nome: "PAPEL HIG INTERFOLHAS FD OPTIPAPER 10X20CM 9.000FL",
+    imagem: "90152.png",
+    dispensersCompativeis: [
+      { codigo: "88796", nome: "SUPORTE PAPEL HIG CAI CAI BRANCO/FUME", imagem: "88796.png" },
+      { codigo: "87826", nome: "DISPENSER PAPEL HIG INTERFOLHAS BLACK WHITE", imagem: "87826.png" },
+      { codigo: "89664", nome: "DISPENSER PAPEL HIG INTERFOLHAS BLACK", imagem: "89664.png" }
+    ]
   }
 ];
 
