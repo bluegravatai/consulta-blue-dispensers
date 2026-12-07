@@ -241,6 +241,15 @@ const catalogoProdutos = [
       { codigo: "90149", nome: "TOALHEIRO BLUE INTERFOLHAS MAX BLACK WHITE", imagem: "90149.png" },
       { codigo: "92606", nome: "TOALHEIRO INTERFOLHAS 2 E 3 DOBRAS WHITE", imagem: "92606.png" }
     ]
+  },
+  {
+    codigo: "92485",
+    nome: "GUARDANAPO LAMINADO LANCHE 15,5X20CM C/4000 FD BLUE",
+    imagem: "92485.png",
+    dispensersCompativeis: [
+      { codigo: "92543", nome: "DISPENSER PORTA GUARDANAPO ELISA PRETO/FUME", imagem: "92543.png" },
+      { codigo: "88616", nome: "PORTA GUARDANAPO DE COLUNA FUME/PRETO", imagem: "88616.png" }
+    ]
   }
 ];
 
