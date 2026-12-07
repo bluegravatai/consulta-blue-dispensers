@@ -118,6 +118,54 @@ const catalogoProdutos = [
       { codigo: "90149", nome: "TOALHEIRO BLUE INTERFOLHAS MAX BLACK WHITE", imagem: "90149.png" },
       { codigo: "92606", nome: "TOALHEIRO INTERFOLHAS 2 E 3 DOBRAS WHITE", imagem: "92606.png" }
     ]
+  },
+  {
+    codigo: "92830",
+    nome: "PAPEL TOALHA BOBINA OPTIPAPER 6X200MTS SLIM",
+    imagem: "92830.png",
+    dispensersCompativeis: [
+      { codigo: "82928", nome: "TOALHEIRO ALAVANCA BRANCO", imagem: "82928.png" },
+      { codigo: "82936", nome: "TOALHEIRO AUTO CORTE COMPACTO BRANCO", imagem: "82936.png" },
+      { codigo: "85338", nome: "TOALHEIRO AUTO CORTE FUME C/BRANCO", imagem: "85338.png" },
+      { codigo: "85965", nome: "TOALHEIRO COMPACTO ELETRONICO BRANCO/FUME", imagem: "85965.png" },
+      { codigo: "88798", nome: "TOALHEIRO ALAVANCA FUME/BRANCO", imagem: "88798.png" },
+      { codigo: "89344", nome: "TOALHEIRO BLUE AUTO CORTE BRAVE BRANCO", imagem: "89344.png" },
+      { codigo: "89345", nome: "TOALHEIRO BLUE AUTO CORTE BRAVE PRETO", imagem: "89345.png" },
+      { codigo: "93543", nome: "DISPENSER P/ PAPEL TOALHA BOBINA ELETRÔNICO C/ SENSOR BRAVE - NOBRE", imagem: "93543.png" },
+      { codigo: "88732", nome: "TOALHEIRO AUTO CORTE BLACK", imagem: "88732.png" }
+    ]
+  },
+  {
+    codigo: "89624",
+    nome: "PAPEL TOALHA BOBINA OPTIPAPER 6X200MTS CONFORT",
+    imagem: "89624.png",
+    dispensersCompativeis: [
+      { codigo: "82928", nome: "TOALHEIRO ALAVANCA BRANCO", imagem: "82928.png" },
+      { codigo: "82936", nome: "TOALHEIRO AUTO CORTE COMPACTO BRANCO", imagem: "82936.png" },
+      { codigo: "85338", nome: "TOALHEIRO AUTO CORTE FUME C/BRANCO", imagem: "85338.png" },
+      { codigo: "85965", nome: "TOALHEIRO COMPACTO ELETRONICO BRANCO/FUME", imagem: "85965.png" },
+      { codigo: "88798", nome: "TOALHEIRO ALAVANCA FUME/BRANCO", imagem: "88798.png" },
+      { codigo: "89344", nome: "TOALHEIRO BLUE AUTO CORTE BRAVE BRANCO", imagem: "89344.png" },
+      { codigo: "89345", nome: "TOALHEIRO BLUE AUTO CORTE BRAVE PRETO", imagem: "89345.png" },
+      { codigo: "93543", nome: "DISPENSER P/ PAPEL TOALHA BOBINA ELETRÔNICO C/ SENSOR BRAVE - NOBRE", imagem: "93543.png" },
+      { codigo: "88732", nome: "TOALHEIRO AUTO CORTE BLACK", imagem: "88732.png" }
+    ]
+  },
+  {
+    codigo: "89625",
+    nome: "PAPEL TOALHA BOBINA OPTIPAPER 6X200MTS PREMIUM",
+    imagem: "89625.png",
+    dispensersCompativeis: [
+      { codigo: "82928", nome: "TOALHEIRO ALAVANCA BRANCO", imagem: "82928.png" },
+      { codigo: "82936", nome: "TOALHEIRO AUTO CORTE COMPACTO BRANCO", imagem: "82936.png" },
+      { codigo: "85338", nome: "TOALHEIRO AUTO CORTE FUME C/BRANCO", imagem: "85338.png" },
+      { codigo: "85965", nome: "TOALHEIRO COMPACTO ELETRONICO BRANCO/FUME", imagem: "85965.png" },
+      { codigo: "88798", nome: "TOALHEIRO ALAVANCA FUME/BRANCO", imagem: "88798.png" },
+      { codigo: "89344", nome: "TOALHEIRO BLUE AUTO CORTE BRAVE BRANCO", imagem: "89344.png" },
+      { codigo: "89345", nome: "TOALHEIRO BLUE AUTO CORTE BRAVE PRETO", imagem: "89345.png" },
+      { codigo: "93543", nome: "DISPENSER P/ PAPEL TOALHA BOBINA ELETRÔNICO C/ SENSOR BRAVE - NOBRE", imagem: "93543.png" },
+      { codigo: "88732", nome: "TOALHEIRO AUTO CORTE BLACK", imagem: "88732.png" }
+    ]
   }
 ];
 
