@@ -250,6 +250,33 @@ const catalogoProdutos = [
       { codigo: "92543", nome: "DISPENSER PORTA GUARDANAPO ELISA PRETO/FUME", imagem: "92543.png" },
       { codigo: "88616", nome: "PORTA GUARDANAPO DE COLUNA FUME/PRETO", imagem: "88616.png" }
     ]
+  },
+  {
+    codigo: "93421",
+    nome: "GUARDANAPO LAMINADO LANCHE 9,5X20CM C/8000 FD BLUE",
+    imagem: "93421.png",
+    dispensersCompativeis: [
+      { codigo: "92543", nome: "DISPENSER PORTA GUARDANAPO ELISA PRETO/FUME", imagem: "92543.png" },
+      { codigo: "88616", nome: "PORTA GUARDANAPO DE COLUNA FUME/PRETO", imagem: "88616.png" }
+    ]
+  },
+  {
+    codigo: "92548",
+    nome: "DISPENSER PLASTICO P/ GUARDANAPO INTERFOLHADO C/PORTA SACHE - BRANCO",
+    imagem: "92548.png",
+    dispensersCompativeis: []
+  },
+  {
+    codigo: "92611",
+    nome: "DISPENSER GUARDANAPO INTERFOLHADO PRETO INOX",
+    imagem: "92611.png",
+    dispensersCompativeis: []
+  },
+  {
+    codigo: "92326",
+    nome: "PORTA GUARDANAPO INTERFOLHADO PRETO",
+    imagem: "92326.png",
+    dispensersCompativeis: []
   }
 ];
 
@@ -281,15 +308,19 @@ function buscarEquipamento() {
 
     // Monta os cards dos dispensers compatíveis
     let htmlDispensers = '';
-    produtoEncontrado.dispensersCompativeis.forEach(dispenser => {
-        htmlDispensers += `
-            <div class="dispenser-card" style="display: inline-block; margin: 10px; text-align: center; border: 1px solid #ddd; padding: 10px; border-radius: 8px; width: 180px; vertical-align: top;">
-                <img src="${dispenser.imagem}" alt="${dispenser.nome}" style="width: 120px; height: 120px; object-fit: contain; margin-bottom: 8px;"><br>
-                <strong>${dispenser.codigo}</strong><br>
-                <span style="font-size: 13px;">${dispenser.nome}</span>
-            </div>
-        `;
-    });
+    if (produtoEncontrado.dispensersCompativeis.length === 0) {
+        htmlDispensers = '<p style="text-align: center; color: #666; width: 100%;">Nenhum dispenser cadastrado para este item.</p>';
+    } else {
+        produtoEncontrado.dispensersCompativeis.forEach(dispenser => {
+            htmlDispensers += `
+                <div class="dispenser-card" style="display: inline-block; margin: 10px; text-align: center; border: 1px solid #ddd; padding: 10px; border-radius: 8px; width: 180px; vertical-align: top;">
+                    <img src="${dispenser.imagem}" alt="${dispenser.nome}" style="width: 120px; height: 120px; object-fit: contain; margin-bottom: 8px;"><br>
+                    <strong>${dispenser.codigo}</strong><br>
+                    <span style="font-size: 13px;">${dispenser.nome}</span>
+                </div>
+            `;
+        });
+    }
 
     // Renderiza o resultado completo na página
     divResultado.innerHTML = `
