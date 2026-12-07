@@ -66,6 +66,58 @@ const catalogoProdutos = [
       { codigo: "89344", nome: "TOALHEIRO BLUE AUTO CORTE BRAVE BRANCO", imagem: "89344.png" },
       { codigo: "89345", nome: "TOALHEIRO BLUE AUTO CORTE BRAVE PRETO", imagem: "89345.png" }
     ]
+  },
+  {
+    codigo: "91105",
+    nome: "PAPEL TOALHA INTERFOLHADA 20X20 FS OPTIPAPER C/ 1.000",
+    imagem: "91105.jpg",
+    dispensersCompativeis: [
+      { codigo: "86145", nome: "TOALHEIRO INTERFOLHADO BRANCO C/BRANCO", imagem: "86145.png" },
+      { codigo: "88800", nome: "TOALHEIRO INTERFOLHADO BRANCO/FUME", imagem: "88800.png" },
+      { codigo: "92707", nome: "TOALHEIRO INTERFOLHAS NOBRE SELECT PRETO FRENTE INOX ESCOVADO", imagem: "92707.png" },
+      { codigo: "88615", nome: "TOALHEIRO BLUE INTERFOLHAS MAX WHITE", imagem: "88615.png" },
+      { codigo: "90149", nome: "TOALHEIRO BLUE INTERFOLHAS MAX BLACK WHITE", imagem: "90149.png" },
+      { codigo: "92606", nome: "TOALHEIRO INTERFOLHAS 2 E 3 DOBRAS WHITE", imagem: "92606.png" }
+    ]
+  },
+  {
+    codigo: "90030",
+    nome: "PAPEL TOALHA INTERFOLHAS FS OPTIPAPER 21.5X20CM 4.500FL",
+    imagem: "90030.png",
+    dispensersCompativeis: [
+      { codigo: "86145", nome: "TOALHEIRO INTERFOLHADO BRANCO C/BRANCO", imagem: "86145.png" },
+      { codigo: "88800", nome: "TOALHEIRO INTERFOLHADO BRANCO/FUME", imagem: "88800.png" },
+      { codigo: "92707", nome: "TOALHEIRO INTERFOLHAS NOBRE SELECT PRETO FRENTE INOX ESCOVADO", imagem: "92707.png" },
+      { codigo: "88615", nome: "TOALHEIRO BLUE INTERFOLHAS MAX WHITE", imagem: "88615.png" },
+      { codigo: "90149", nome: "TOALHEIRO BLUE INTERFOLHAS MAX BLACK WHITE", imagem: "90149.png" },
+      { codigo: "92606", nome: "TOALHEIRO INTERFOLHAS 2 E 3 DOBRAS WHITE", imagem: "92606.png" }
+    ]
+  },
+  {
+    codigo: "90029",
+    nome: "PAPEL TOALHA INTERFOLHAS FS OPTIPAPER 18X250 PREMIUM 4.500FLS",
+    imagem: "90029.png",
+    dispensersCompativeis: [
+      { codigo: "86145", nome: "TOALHEIRO INTERFOLHADO BRANCO C/BRANCO", imagem: "86145.png" },
+      { codigo: "88800", nome: "TOALHEIRO INTERFOLHADO BRANCO/FUME", imagem: "88800.png" },
+      { codigo: "92707", nome: "TOALHEIRO INTERFOLHAS NOBRE SELECT PRETO FRENTE INOX ESCOVADO", imagem: "92707.png" },
+      { codigo: "88615", nome: "TOALHEIRO BLUE INTERFOLHAS MAX WHITE", imagem: "88615.png" },
+      { codigo: "90149", nome: "TOALHEIRO BLUE INTERFOLHAS MAX BLACK WHITE", imagem: "90149.png" },
+      { codigo: "92606", nome: "TOALHEIRO INTERFOLHAS 2 E 3 DOBRAS WHITE", imagem: "92606.png" }
+    ]
+  },
+  {
+    codigo: "90330",
+    nome: "PAPEL TOALHA INTERFOLHAS FD OPTIPAPER 12X200",
+    imagem: "90330.png",
+    dispensersCompativeis: [
+      { codigo: "86145", nome: "TOALHEIRO INTERFOLHADO BRANCO C/BRANCO", imagem: "86145.png" },
+      { codigo: "88800", nome: "TOALHEIRO INTERFOLHADO BRANCO/FUME", imagem: "88800.png" },
+      { codigo: "92707", nome: "TOALHEIRO INTERFOLHAS NOBRE SELECT PRETO FRENTE INOX ESCOVADO", imagem: "92707.png" },
+      { codigo: "88615", nome: "TOALHEIRO BLUE INTERFOLHAS MAX WHITE", imagem: "88615.png" },
+      { codigo: "90149", nome: "TOALHEIRO BLUE INTERFOLHAS MAX BLACK WHITE", imagem: "90149.png" },
+      { codigo: "92606", nome: "TOALHEIRO INTERFOLHAS 2 E 3 DOBRAS WHITE", imagem: "92606.png" }
+    ]
   }
 ];
 
