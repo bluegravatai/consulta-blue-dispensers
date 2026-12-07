@@ -41,7 +41,7 @@ function buscarEquipamento() {
 
     if (codigoDigitado === "") {
         caixaResultado.className = "erro";
-        caixoResultado.innerHTML = "Por favor, digite o código do produto.";
+        caixaResultado.innerHTML = "Por favor, digite o código do produto.";
         return;
     }
 
