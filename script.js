@@ -166,6 +166,45 @@ const catalogoProdutos = [
       { codigo: "93543", nome: "DISPENSER P/ PAPEL TOALHA BOBINA ELETRÔNICO C/ SENSOR BRAVE - NOBRE", imagem: "93543.png" },
       { codigo: "88732", nome: "TOALHEIRO AUTO CORTE BLACK", imagem: "88732.png" }
     ]
+  },
+  {
+    codigo: "90164",
+    nome: "PAPEL HIGIENICO ROLAO FS OPTIPAPER 8X300X10CM",
+    imagem: "90164.png",
+    dispensersCompativeis: [
+      { codigo: "82938", nome: "DISPENSER ROLAO BRANCO PLESTIN", imagem: "82938.png" },
+      { codigo: "85340", nome: "DISPENSER ROLAO FUME C/BRANCO", imagem: "85340.png" },
+      { codigo: "85641", nome: "DISPENSER ROLAO BLUE TRANSP/BCO - CENTURY PLESTIN", imagem: "85641.png" },
+      { codigo: "86680", nome: "DISPENSER ROLAO BLACK WHITE", imagem: "86680.png" },
+      { codigo: "86892", nome: "DISPENSER ROLAO BLACK - BLUE", imagem: "86892.png" },
+      { codigo: "87116", nome: "DISPENSER ROLAO BLUE WHITE", imagem: "87116.png" }
+    ]
+  },
+  {
+    codigo: "89626",
+    nome: "PAPEL HIGIENICO ROLAO OPTIPAPER 8X400MTS PREMIUM",
+    imagem: "89626.png",
+    dispensersCompativeis: [
+      { codigo: "82938", nome: "DISPENSER ROLAO BRANCO PLESTIN", imagem: "82938.png" },
+      { codigo: "85340", nome: "DISPENSER ROLAO FUME C/BRANCO", imagem: "85340.png" },
+      { codigo: "85641", nome: "DISPENSER ROLAO BLUE TRANSP/BCO - CENTURY PLESTIN", imagem: "85641.png" },
+      { codigo: "86680", nome: "DISPENSER ROLAO BLACK WHITE", imagem: "86680.png" },
+      { codigo: "86892", nome: "DISPENSER ROLAO BLACK - BLUE", imagem: "86892.png" },
+      { codigo: "87116", nome: "DISPENSER ROLAO BLUE WHITE", imagem: "87116.png" }
+    ]
+  },
+  {
+    codigo: "89753",
+    nome: "PAPEL HIGIENICO ROLAO OPTIPAPER FD 8X250MTS PREMIUM",
+    imagem: "89753.png",
+    dispensersCompativeis: [
+      { codigo: "82938", nome: "DISPENSER ROLAO BRANCO PLESTIN", imagem: "82938.png" },
+      { codigo: "85340", nome: "DISPENSER ROLAO FUME C/BRANCO", imagem: "85340.png" },
+      { codigo: "85641", nome: "DISPENSER ROLAO BLUE TRANSP/BCO - CENTURY PLESTIN", imagem: "85641.png" },
+      { codigo: "86680", nome: "DISPENSER ROLAO BLACK WHITE", imagem: "86680.png" },
+      { codigo: "86892", nome: "DISPENSER ROLAO BLACK - BLUE", imagem: "86892.png" },
+      { codigo: "87116", nome: "DISPENSER ROLAO BLUE WHITE", imagem: "87116.png" }
+    ]
   }
 ];
 
