@@ -1,4 +1,4 @@
-// Arquivo script.js - Catálogo de Produtos e Dispensers Compatíveis
+// Arquivo script.js - Catálogo completo de Produtos e Dispensers Compatíveis
 
 const catalogoProdutos = [
   {
@@ -39,12 +39,38 @@ const catalogoProdutos = [
       { codigo: "89344", nome: "TOALHEIRO BLUE AUTO CORTE BRAVE BRANCO", imagem: "89344_2.png" },
       { codigo: "89345", nome: "TOALHEIRO BLUE AUTO CORTE BRAVE PRETO", imagem: "89345_2.png" }
     ]
+  },
+  {
+    codigo: "89975",
+    nome: "PAPEL TOALHA BOBINA BLUE EXCELLENCE",
+    imagem: "89975.png",
+    dispensersCompativeis: [
+      { codigo: "82936", nome: "TOALHEIRO AUTO CORTE COMPACTO BRANCO", imagem: "82936.png" },
+      { codigo: "85338", nome: "TOALHEIRO AUTO CORTE FUME C/BRANCO", imagem: "85338.png" },
+      { codigo: "89344", nome: "TOALHEIRO BLUE AUTO CORTE BRAVE BRANCO", imagem: "89344.png" },
+      { codigo: "89345", nome: "TOALHEIRO BLUE AUTO CORTE BRAVE PRETO", imagem: "89345.png" }
+    ]
+  },
+  {
+    codigo: "85314",
+    nome: "PAPEL TOALHA BOBINA BLUE CLASSIC",
+    imagem: "85314.png",
+    dispensersCompativeis: [
+      { codigo: "82928", nome: "TOALHEIRO ALAVANCA BRANCO", imagem: "82928.png" },
+      { codigo: "88798", nome: "TOALHEIRO ALAVANCA FUME/BRANCO", imagem: "88798.png" },
+      { codigo: "92920", nome: "TOALHEIRO ALAVANCA BRANCO CENTURY", imagem: "92920.jpg" }
+    ]
   }
 ];
 
-// Função de exemplo para carregar ou renderizar os dados no seu projeto
-function inicializarCatalogo() {
-  console.log("Catálogo carregado com sucesso!", catalogoProdutos);
+// Exemplo de função de busca para o seu projeto
+function buscarProduto(codigoDigitado) {
+  const produto = catalogoProdutos.find(p => p.codigo === codigoDigitado);
+  if (produto) {
+    console.log("Produto encontrado:", produto);
+    return produto;
+  } else {
+    console.log("Nenhum produto encontrado para o código:", codigoDigitado);
+    return null;
+  }
 }
-
-document.addEventListener("DOMContentLoaded", inicializarCatalogo);
