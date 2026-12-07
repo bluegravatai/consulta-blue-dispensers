@@ -1,4 +1,4 @@
-// Arquivo script.js - Catálogo completo de Produtos e Dispensers Compatíveis
+// Arquivo script.js - Catálogo de Produtos e Dispensers Compatíveis
 
 const catalogoProdutos = [
   {
@@ -62,15 +62,3 @@ const catalogoProdutos = [
     ]
   }
 ];
-
-// Exemplo de função de busca para o seu projeto
-function buscarProduto(codigoDigitado) {
-  const produto = catalogoProdutos.find(p => p.codigo === codigoDigitado);
-  if (produto) {
-    console.log("Produto encontrado:", produto);
-    return produto;
-  } else {
-    console.log("Nenhum produto encontrado para o código:", codigoDigitado);
-    return null;
-  }
-}
