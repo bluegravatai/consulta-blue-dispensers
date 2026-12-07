@@ -62,3 +62,53 @@ const catalogoProdutos = [
     ]
   }
 ];
+
+// Função chamada pelo botão "Consultar" e pelos botões de exemplo
+function testarCodigo(codigo) {
+    document.getElementById('campoCodigo').value = codigo;
+    buscarEquipamento();
+}
+
+function buscarEquipamento() {
+    const codigoInput = document.getElementById('campoCodigo').value.trim();
+    const divResultado = document.getElementById('resultado');
+
+    if (!codigoInput) {
+        divResultado.innerHTML = '<p style="color: red; text-align: center;">Por favor, digite um código de produto.</p>';
+        divResultado.className = 'resultado-visivel';
+        return;
+    }
+
+    // Procura o produto no array
+    const produtoEncontrado = catalogoProdutos.find(p => p.codigo === codigoInput);
+
+    if (!produtoEncontrado) {
+        divResultado.innerHTML = `<p style="color: red; text-align: center;">Produto com o código "${codigoInput}" não encontrado.</p>`;
+        divResultado.className = 'resultado-visivel';
+        return;
+    }
+
+    // Monta o HTML com a imagem do produto e a lista dos dispensers
+    let htmlDispensers = '';
+    produtoEncontrado.dispensersCompativeis.forEach(dispenser => {
+        htmlDispensers += `
+            <div class="dispenser-card" style="display: inline-block; margin: 10px; text-align: center; border: 1px solid #ddd; padding: 10px; border-radius: 8px;">
+                <img src="${dispenser.imagem}" alt="${dispenser.nome}" style="width: 120px; height: 120px; object-fit: contain;"><br>
+                <strong>${dispenser.codigo}</strong><br>
+                <span>${dispenser.nome}</span>
+            </div>
+        `;
+    });
+
+    divResultado.innerHTML = `
+        <div style="text-align: center; margin-bottom: 20px;">
+            <h2>${produtoEncontrado.nome} (Cód: ${produtoEncontrado.codigo})</h2>
+            <img src="${produtoEncontrado.imagem}" alt="${produtoEncontrado.nome}" style="max-width: 200px; height: auto; border-radius: 8px;"><br>
+        </div>
+        <h3>Dispensers Compatíveis:</h3>
+        <div class="lista-dispensers" style="text-align: center;">
+            ${htmlDispensers}
+        </div>
+    `;
+    divResultado.className = 'resultado-visivel';
+}
