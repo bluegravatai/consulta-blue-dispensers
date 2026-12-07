@@ -1,6 +1,32 @@
-// Arquivo script.js - Catálogo de Produtos e Dispensers Compatíveis (Imagens na raiz)
+// Arquivo script.js - Catálogo de Produtos e Dispensers Compatíveis (Blue Distribuição Brasil)
 
 const catalogoProdutos = [
+  {
+    codigo: "89975",
+    nome: "PAPEL HIGIENICO ROLAO BRANCO LUXO 8X300X10CM",
+    imagem: "89975.png",
+    dispensersCompativeis: [
+      { codigo: "82938", nome: "DISPENSER ROLAO BRANCO PLESTIN", imagem: "82938.png" },
+      { codigo: "85340", nome: "DISPENSER ROLAO FUME C/BRANCO", imagem: "85340.png" },
+      { codigo: "85641", nome: "DISPENSER ROLAO BLUE TRANSP/BCO - CENTURY PLESTIN", imagem: "85641.png" },
+      { codigo: "86680", nome: "DISPENSER ROLAO BLACK WHITE", imagem: "86680.png" },
+      { codigo: "86892", nome: "DISPENSER ROLAO BLACK - BLUE", imagem: "86892.png" },
+      { codigo: "87116", nome: "DISPENSER ROLAO BLUE WHITE", imagem: "87116.png" }
+    ]
+  },
+  {
+    codigo: "85314",
+    nome: "PAPEL HIGIENICO BLUE SR PREMIUM 8X300X10CM",
+    imagem: "85314.png",
+    dispensersCompativeis: [
+      { codigo: "82938", nome: "DISPENSER ROLAO BRANCO PLESTIN", imagem: "82938.png" },
+      { codigo: "85340", nome: "DISPENSER ROLAO FUME C/BRANCO", imagem: "85340.png" },
+      { codigo: "85641", nome: "DISPENSER ROLAO BLUE TRANSP/BCO - CENTURY PLESTIN", imagem: "85641.png" },
+      { codigo: "86680", nome: "DISPENSER ROLAO BLACK WHITE", imagem: "86680.png" },
+      { codigo: "86892", nome: "DISPENSER ROLAO BLACK - BLUE", imagem: "86892.png" },
+      { codigo: "87116", nome: "DISPENSER ROLAO BLUE WHITE", imagem: "87116.png" }
+    ]
+  },
   {
     codigo: "85326",
     nome: "PAPEL TOALHA BOBINA BLUE CONFORT 6X200MT",
@@ -9,12 +35,12 @@ const catalogoProdutos = [
       { codigo: "82928", nome: "TOALHEIRO ALAVANCA BRANCO", imagem: "82928.png" },
       { codigo: "82936", nome: "TOALHEIRO AUTO CORTE COMPACTO BRANCO", imagem: "82936.png" },
       { codigo: "85338", nome: "TOALHEIRO AUTO CORTE FUME C/BRANCO", imagem: "85338.png" },
-      { codigo: "92920", nome: "TOALHEIRO ALAVANCA BRANCO CENTURY", imagem: "92920.jpg" },
+      { codigo: "85965", nome: "TOALHEIRO COMPACTO ELETRONICO BRANCO/FUME", imagem: "85965.png" },
       { codigo: "88798", nome: "TOALHEIRO ALAVANCA FUME/BRANCO", imagem: "88798.png" },
-      { codigo: "88732", nome: "TOALHEIRO AUTO CORTE BLACK", imagem: "88732.png" },
       { codigo: "89344", nome: "TOALHEIRO BLUE AUTO CORTE BRAVE BRANCO", imagem: "89344.png" },
       { codigo: "89345", nome: "TOALHEIRO BLUE AUTO CORTE BRAVE PRETO", imagem: "89345.png" },
-      { codigo: "93543", nome: "DISPENSER P/ PAPEL TOALHA BOBINA ELETRÔNICO C/ SENSOR BRAVE - NOBRE", imagem: "93543.png" }
+      { codigo: "93543", nome: "DISPENSER P/ PAPEL TOALHA BOBINA ELETRÔNICO C/ SENSOR BRAVE - NOBRE", imagem: "93543.png" },
+      { codigo: "88732", nome: "TOALHEIRO AUTO CORTE BLACK", imagem: "88732.png" }
     ]
   },
   {
@@ -25,10 +51,11 @@ const catalogoProdutos = [
       { codigo: "82928", nome: "TOALHEIRO ALAVANCA BRANCO", imagem: "82928_2.png" },
       { codigo: "82936", nome: "TOALHEIRO AUTO CORTE COMPACTO BRANCO", imagem: "82936_2.png" },
       { codigo: "85338", nome: "TOALHEIRO AUTO CORTE FUME C/BRANCO", imagem: "85338_2.png" },
+      { codigo: "85965", nome: "TOALHEIRO COMPACTO ELETRONICO BRANCO/FUME", imagem: "85965_2.png" },
       { codigo: "88798", nome: "TOALHEIRO ALAVANCA FUME/BRANCO", imagem: "88798_2.png" },
-      { codigo: "92920", nome: "TOALHEIRO ALAVANCA BRANCO CENTURY", imagem: "92920_2.jpg" },
       { codigo: "89344", nome: "TOALHEIRO BLUE AUTO CORTE BRAVE BRANCO", imagem: "89344_2.png" },
-      { codigo: "89345", nome: "TOALHEIRO BLUE AUTO CORTE BRAVE PRETO", imagem: "89345_2.png" }
+      { codigo: "89345", nome: "TOALHEIRO BLUE AUTO CORTE BRAVE PRETO", imagem: "89345_2.png" },
+      { codigo: "93543", nome: "DISPENSER P/ PAPEL TOALHA BOBINA ELETRÔNICO C/ SENSOR BRAVE - NOBRE", imagem: "93543_2.png" }
     ]
   },
   {
@@ -39,36 +66,16 @@ const catalogoProdutos = [
       { codigo: "89344", nome: "TOALHEIRO BLUE AUTO CORTE BRAVE BRANCO", imagem: "89344_2.png" },
       { codigo: "89345", nome: "TOALHEIRO BLUE AUTO CORTE BRAVE PRETO", imagem: "89345_2.png" }
     ]
-  },
-  {
-    codigo: "89975",
-    nome: "PAPEL TOALHA BOBINA BLUE EXCELLENCE",
-    imagem: "89975.png",
-    dispensersCompativeis: [
-      { codigo: "82936", nome: "TOALHEIRO AUTO CORTE COMPACTO BRANCO", imagem: "82936.png" },
-      { codigo: "85338", nome: "TOALHEIRO AUTO CORTE FUME C/BRANCO", imagem: "85338.png" },
-      { codigo: "89344", nome: "TOALHEIRO BLUE AUTO CORTE BRAVE BRANCO", imagem: "89344.png" },
-      { codigo: "89345", nome: "TOALHEIRO BLUE AUTO CORTE BRAVE PRETO", imagem: "89345.png" }
-    ]
-  },
-  {
-    codigo: "85314",
-    nome: "PAPEL TOALHA BOBINA BLUE CLASSIC",
-    imagem: "85314.png",
-    dispensersCompativeis: [
-      { codigo: "82928", nome: "TOALHEIRO ALAVANCA BRANCO", imagem: "82928.png" },
-      { codigo: "88798", nome: "TOALHEIRO ALAVANCA FUME/BRANCO", imagem: "88798.png" },
-      { codigo: "92920", nome: "TOALHEIRO ALAVANCA BRANCO CENTURY", imagem: "92920.jpg" }
-    ]
   }
 ];
 
-// Função chamada pelo botão "Consultar" e pelos botões de exemplo
+// Função chamada pelos botões de exemplo
 function testarCodigo(codigo) {
     document.getElementById('campoCodigo').value = codigo;
     buscarEquipamento();
 }
 
+// Função principal de busca e exibição
 function buscarEquipamento() {
     const codigoInput = document.getElementById('campoCodigo').value.trim();
     const divResultado = document.getElementById('resultado');
@@ -79,7 +86,7 @@ function buscarEquipamento() {
         return;
     }
 
-    // Procura o produto no array
+    // Procura o produto correspondente no array
     const produtoEncontrado = catalogoProdutos.find(p => p.codigo === codigoInput);
 
     if (!produtoEncontrado) {
@@ -88,24 +95,25 @@ function buscarEquipamento() {
         return;
     }
 
-    // Monta o HTML com a imagem do produto e a lista dos dispensers
+    // Monta os cards dos dispensers compatíveis
     let htmlDispensers = '';
     produtoEncontrado.dispensersCompativeis.forEach(dispenser => {
         htmlDispensers += `
-            <div class="dispenser-card" style="display: inline-block; margin: 10px; text-align: center; border: 1px solid #ddd; padding: 10px; border-radius: 8px;">
-                <img src="${dispenser.imagem}" alt="${dispenser.nome}" style="width: 120px; height: 120px; object-fit: contain;"><br>
+            <div class="dispenser-card" style="display: inline-block; margin: 10px; text-align: center; border: 1px solid #ddd; padding: 10px; border-radius: 8px; width: 180px; vertical-align: top;">
+                <img src="${dispenser.imagem}" alt="${dispenser.nome}" style="width: 120px; height: 120px; object-fit: contain; margin-bottom: 8px;"><br>
                 <strong>${dispenser.codigo}</strong><br>
-                <span>${dispenser.nome}</span>
+                <span style="font-size: 13px;">${dispenser.nome}</span>
             </div>
         `;
     });
 
+    // Renderiza o resultado completo na página
     divResultado.innerHTML = `
         <div style="text-align: center; margin-bottom: 20px;">
             <h2>${produtoEncontrado.nome} (Cód: ${produtoEncontrado.codigo})</h2>
-            <img src="${produtoEncontrado.imagem}" alt="${produtoEncontrado.nome}" style="max-width: 200px; height: auto; border-radius: 8px;"><br>
+            <img src="${produtoEncontrado.imagem}" alt="${produtoEncontrado.nome}" style="max-width: 200px; height: auto; border-radius: 8px; margin-top: 10px;"><br>
         </div>
-        <h3>Dispensers Compatíveis:</h3>
+        <h3 style="text-align: center; margin-top: 20px;">Dispensers Compatíveis:</h3>
         <div class="lista-dispensers" style="text-align: center;">
             ${htmlDispensers}
         </div>
