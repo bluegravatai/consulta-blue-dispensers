@@ -215,6 +215,19 @@ const catalogoProdutos = [
       { codigo: "87826", nome: "DISPENSER PAPEL HIG INTERFOLHAS BLACK WHITE", imagem: "87826.png" },
       { codigo: "89664", nome: "DISPENSER PAPEL HIG INTERFOLHAS BLACK", imagem: "89664.png" }
     ]
+  },
+  {
+    codigo: "90254",
+    nome: "PAPEL HIGIENICO BRANCO 8X300M",
+    imagem: "90254.png",
+    dispensersCompativeis: [
+      { codigo: "82938", nome: "DISPENSER ROLAO BRANCO PLESTIN", imagem: "82938.png" },
+      { codigo: "85340", nome: "DISPENSER ROLAO FUME C/BRANCO", imagem: "85340.png" },
+      { codigo: "85641", nome: "DISPENSER ROLAO BLUE TRANSP/BCO - CENTURY PLESTIN", imagem: "85641.png" },
+      { codigo: "86680", nome: "DISPENSER ROLAO BLACK WHITE", imagem: "86680.png" },
+      { codigo: "86892", nome: "DISPENSER ROLAO BLACK - BLUE", imagem: "86892.png" },
+      { codigo: "87116", nome: "DISPENSER ROLAO BLUE WHITE", imagem: "87116.png" }
+    ]
   }
 ];
 
