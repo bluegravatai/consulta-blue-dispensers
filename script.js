@@ -247,8 +247,9 @@ const catalogoProdutos = [
     nome: "GUARDANAPO LAMINADO LANCHE 15,5X20CM C/4000 FD BLUE",
     imagem: "92485.png",
     dispensersCompativeis: [
-      { codigo: "92543", nome: "DISPENSER PORTA GUARDANAPO ELISA PRETO/FUME", imagem: "92543.png" },
-      { codigo: "88616", nome: "PORTA GUARDANAPO DE COLUNA FUME/PRETO", imagem: "88616.png" }
+      { codigo: "92548", nome: "DISPENSER PLASTICO P/ GUARDANAPO INTERFOLHADO C/PORTA SACHE - BRANCO", imagem: "92548.png" },
+      { codigo: "92611", nome: "DISPENSER GUARDANAPO INTERFOLHADO PRETO INOX", imagem: "92611.png" },
+      { codigo: "92326", nome: "PORTA GUARDANAPO INTERFOLHADO PRETO", imagem: "92326.png" }
     ]
   },
   {
@@ -256,8 +257,9 @@ const catalogoProdutos = [
     nome: "GUARDANAPO LAMINADO LANCHE 9,5X20CM C/8000 FD BLUE",
     imagem: "93421.png",
     dispensersCompativeis: [
-      { codigo: "92543", nome: "DISPENSER PORTA GUARDANAPO ELISA PRETO/FUME", imagem: "92543.png" },
-      { codigo: "88616", nome: "PORTA GUARDANAPO DE COLUNA FUME/PRETO", imagem: "88616.png" }
+      { codigo: "92548", nome: "DISPENSER PLASTICO P/ GUARDANAPO INTERFOLHADO C/PORTA SACHE - BRANCO", imagem: "92548.png" },
+      { codigo: "92611", nome: "DISPENSER GUARDANAPO INTERFOLHADO PRETO INOX", imagem: "92611.png" },
+      { codigo: "92326", nome: "PORTA GUARDANAPO INTERFOLHADO PRETO", imagem: "92326.png" }
     ]
   },
   {
