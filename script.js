@@ -1,4 +1,4 @@
-// Arquivo script.js - Catálogo de Produtos e Dispensers Compatíveis
+// Arquivo script.js - Catálogo de Produtos e Dispensers Compatíveis (Imagens na raiz)
 
 const catalogoProdutos = [
   {
