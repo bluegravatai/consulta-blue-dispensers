@@ -1,80 +1,50 @@
-// Catálogo de Equipamentos (Dispensers) - sem o prefixo img/
-const dispensers = {
-    "86680": { codigo: "86680", nome: "DISPENSER ROLAO BLACK WHITE", imagem: "86680.png" },
-    "86892": { codigo: "86892", nome: "DISPENSER ROLAO BLACK - BLUE", imagem: "86892.png" },
-    "87116": { codigo: "87116", nome: "DISPENSER ROLAO BLUE WHITE", imagem: "87116.png" },
-    "82938": { codigo: "82938", nome: "DISPENSER ROLAO BRANCO PLESTIN", imagem: "82938.png" },
-    "85340": { codigo: "85340", nome: "DISPENSER ROLAO FUME C/BRANCO", imagem: "85340.png" },
-    "85641": { codigo: "85641", nome: "DISPENSER ROLAO BLUE TRANSP/BCO - CENTURY PLESTIN", imagem: "85641.png" }
-};
+// Arquivo script.js - Catálogo de Produtos e Dispensers Compatíveis
 
-// Base de Produtos e seus dispensers compatíveis
-const produtos = {
-    "89975": {
-        codigo: "89975",
-        nome: "PAPEL HIGIENICO ROLAO BRANCO LUXO 8X300X10CM",
-        imagem: "89975.png",
-        compativeis: ["86680", "86892", "87116", "82938", "85340", "85641"]
-    },
-    "85314": {
-        codigo: "85314",
-        nome: "PAPEL HIGIENICO BLUE SR PREMIUM 8X300X10CM",
-        imagem: "85314.png",
-        compativeis: ["86680", "86892", "87116", "82938", "85340", "85641"]
-    }
-};
+const catalogoProdutos = [
+  {
+    codigo: "85326",
+    nome: "PAPEL TOALHA BOBINA BLUE CONFORT 6X200MT",
+    imagem: "85326.png",
+    dispensersCompativeis: [
+      { codigo: "82928", nome: "TOALHEIRO ALAVANCA BRANCO", imagem: "82928.png" },
+      { codigo: "82936", nome: "TOALHEIRO AUTO CORTE COMPACTO BRANCO", imagem: "82936.png" },
+      { codigo: "85338", nome: "TOALHEIRO AUTO CORTE FUME C/BRANCO", imagem: "85338.png" },
+      { codigo: "92920", nome: "TOALHEIRO ALAVANCA BRANCO CENTURY", imagem: "92920.jpg" },
+      { codigo: "88798", nome: "TOALHEIRO ALAVANCA FUME/BRANCO", imagem: "88798.png" },
+      { codigo: "88732", nome: "TOALHEIRO AUTO CORTE BLACK", imagem: "88732.png" },
+      { codigo: "89344", nome: "TOALHEIRO BLUE AUTO CORTE BRAVE BRANCO", imagem: "89344.png" },
+      { codigo: "89345", nome: "TOALHEIRO BLUE AUTO CORTE BRAVE PRETO", imagem: "89345.png" },
+      { codigo: "93543", nome: "DISPENSER P/ PAPEL TOALHA BOBINA ELETRÔNICO C/ SENSOR BRAVE - NOBRE", imagem: "93543.png" }
+    ]
+  },
+  {
+    codigo: "91427",
+    nome: "PAPEL TOALHA BOBINA BLUE ECONOMIC 6X260 MTS",
+    imagem: "91427.png",
+    dispensersCompativeis: [
+      { codigo: "82928", nome: "TOALHEIRO ALAVANCA BRANCO", imagem: "82928_2.png" },
+      { codigo: "82936", nome: "TOALHEIRO AUTO CORTE COMPACTO BRANCO", imagem: "82936_2.png" },
+      { codigo: "85338", nome: "TOALHEIRO AUTO CORTE FUME C/BRANCO", imagem: "85338_2.png" },
+      { codigo: "88798", nome: "TOALHEIRO ALAVANCA FUME/BRANCO", imagem: "88798_2.png" },
+      { codigo: "92920", nome: "TOALHEIRO ALAVANCA BRANCO CENTURY", imagem: "92920_2.jpg" },
+      { codigo: "89344", nome: "TOALHEIRO BLUE AUTO CORTE BRAVE BRANCO", imagem: "89344_2.png" },
+      { codigo: "89345", nome: "TOALHEIRO BLUE AUTO CORTE BRAVE PRETO", imagem: "89345_2.png" }
+    ]
+  },
+  {
+    codigo: "90921",
+    nome: "PAPEL TOALHA BOBINA BLUE PREMIUM MAX 6X300X19",
+    imagem: "90921.png",
+    dispensersCompativeis: [
+      { codigo: "89344", nome: "TOALHEIRO BLUE AUTO CORTE BRAVE BRANCO", imagem: "89344_2.png" },
+      { codigo: "89345", nome: "TOALHEIRO BLUE AUTO CORTE BRAVE PRETO", imagem: "89345_2.png" }
+    ]
+  }
+];
 
-document.getElementById("campoCodigo").addEventListener("keypress", function(event) {
-    if (event.key === "Enter") {
-        buscarEquipamento();
-    }
-});
-
-function testarCodigo(cod) {
-    document.getElementById("campoCodigo").value = cod;
-    buscarEquipamento();
+// Função de exemplo para carregar ou renderizar os dados no seu projeto
+function inicializarCatalogo() {
+  console.log("Catálogo carregado com sucesso!", catalogoProdutos);
 }
 
-function buscarEquipamento() {
-    const codigoDigitado = document.getElementById("campoCodigo").value.trim().toUpperCase();
-    const caixaResultado = document.getElementById("resultado");
-
-    if (codigoDigitado === "") {
-        caixaResultado.className = "erro";
-        caixaResultado.innerHTML = "Por favor, digite o código do produto.";
-        return;
-    }
-
-    const item = produtos[codigoDigitado];
-
-    if (item) {
-        const cardsDispensers = item.compativeis.map(codDisp => {
-            const disp = dispensers[codDisp];
-            return `
-                <div class="dispenser-card">
-                    <img src="${disp.imagem}" alt="${disp.nome}">
-                    <span class="dispenser-codigo">Cód: ${disp.codigo}</span>
-                    <div class="dispenser-nome">${disp.nome}</div>
-                </div>
-            `;
-        }).join("");
-
-        caixaResultado.className = "sucesso";
-        caixaResultado.innerHTML = `
-            <div class="produto-card">
-                <img src="${item.imagem}" alt="${item.nome}">
-                <div class="produto-info">
-                    <span class="badge">CÓD. ${item.codigo}</span>
-                    <h2>${item.nome}</h2>
-                </div>
-            </div>
-            <h3 class="secao-titulo">Dispensers Compatíveis (${item.compativeis.length}):</h3>
-            <div class="dispensers-grid">
-                ${cardsDispensers}
-            </div>
-        `;
-    } else {
-        caixaResultado.className = "erro";
-        caixaResultado.innerHTML = `O código <strong>"${codigoDigitado}"</strong> não foi encontrado no catálogo.`;
-    }
-}
+document.addEventListener("DOMContentLoaded", inicializarCatalogo);
