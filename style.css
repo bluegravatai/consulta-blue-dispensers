@@ -17,6 +17,8 @@ body {
     background-color: #ffffff;
     padding: 30px 25px;
     border-radius: 12px;
+    border-top: 6px solid #0077c8;
+    overflow: hidden;
     box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
 }
 
@@ -47,6 +49,7 @@ header p {
 /* Área de busca (campo + botão Consultar) */
 .busca-box {
     display: flex;
+    flex-wrap: wrap;
     gap: 10px;
     justify-content: center;
     align-items: center;
@@ -55,7 +58,7 @@ header p {
 }
 
 #campoCodigo {
-    flex: 1 1 auto;
+    flex: 1 1 200px;
     min-width: 0;
     padding: 12px 14px;
     font-size: 1rem;
@@ -144,6 +147,7 @@ header p {
     .container {
         padding: 20px 15px;
         border-radius: 10px;
+        border-top: 6px solid #0077c8;
     }
 
     .logo {
