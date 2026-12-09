@@ -331,13 +331,13 @@ function buscarEquipamento() {
     } else {
         produtoEncontrado.dispensersCompativeis.forEach(dispenser => {
             htmlDispensers += `
-                <div class="dispenser-card" style="display: inline-block; margin: 10px; text-align: center; border: 1px solid #ddd; padding: 10px; border-radius: 8px; width: 180px; vertical-align: top;">
-                    <img src="${dispenser.imagem}" alt="${dispenser.nome}" style="width: 120px; height: 120px; object-fit: contain; margin-bottom: 8px;"><br>
-                    <strong>${dispenser.codigo}</strong><br>
-                    <span style="font-size: 13px;">${dispenser.nome}</span>
-                </div>
-            `;
-        });
+                <div class="dispenser-card" style="display: inline-block; margin: 10px; text-align: center; border: 1px solid #ddd; padding: 10px; border-radius: 8px; width: 180px; max-width: 100%; vertical-align: top;">
+                <img src="${dispenser.imagem}" alt="${dispenser.nome}" style="width: 100%; max-width: 120px; height: 120px; object-fit: contain; margin-bottom: 8px;"><br>
+                <strong>${dispenser.codigo}</strong><br>
+                <span style="font-size: 13px;">${dispenser.nome}</span>
+            </div>
+        `;
+    });
     }
 
     // Renderiza o resultado completo na página
